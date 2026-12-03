@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:31:31.709Z",
+  "generatedAt": "2026-12-03T05:42:24.849Z",
   "countries": [
     {
       "code": "FR",
@@ -11,155 +11,155 @@
         {
           "keyword": "Ligue 1",
           "volume": 95,
-          "change": 5,
+          "change": 2,
           "category": "Actualité",
           "history": [
-            45,
+            83,
+            77,
             73,
-            52,
-            42,
-            73,
-            44,
-            57
+            60,
+            76,
+            69,
+            61
           ]
         },
         {
           "keyword": "IA générative",
           "volume": 88,
-          "change": 50,
+          "change": 12,
           "category": "Actualité",
           "history": [
-            56,
-            78,
-            76,
-            86,
-            48,
-            83,
-            44
+            41,
+            51,
+            81,
+            71,
+            67,
+            71,
+            63
           ]
         },
         {
           "keyword": "Météo Paris",
           "volume": 81,
-          "change": 39,
+          "change": 4,
           "category": "Actualité",
           "history": [
-            82,
-            62,
-            82,
-            61,
-            54,
-            52,
-            64
+            48,
+            75,
+            74,
+            66,
+            59,
+            77,
+            65
           ]
         },
         {
           "keyword": "Netflix",
           "volume": 74,
-          "change": 8,
+          "change": 19,
           "category": "Divertissement",
           "history": [
-            55,
+            67,
+            64,
             48,
-            71,
-            77,
-            75,
-            60,
-            52
+            51,
+            61,
+            49,
+            78
           ]
         },
         {
           "keyword": "CAC 40",
           "volume": 67,
-          "change": 14,
+          "change": 45,
           "category": "Actualité",
           "history": [
             50,
+            66,
+            71,
+            69,
+            83,
             67,
-            81,
-            63,
-            50,
-            63,
-            66
+            62
           ]
         },
         {
           "keyword": "Roland Garros",
           "volume": 60,
-          "change": 42,
+          "change": 25,
           "category": "Actualité",
           "history": [
-            85,
-            79,
-            79,
-            48,
-            82,
+            62,
             58,
-            51
+            75,
+            42,
+            50,
+            80,
+            64
           ]
         },
         {
           "keyword": "ChatGPT",
           "volume": 53,
-          "change": 26,
+          "change": 34,
           "category": "Tech",
           "history": [
-            85,
-            73,
-            55,
-            89,
-            77,
-            46,
-            46
+            84,
+            79,
+            87,
+            51,
+            63,
+            41,
+            76
           ]
         },
         {
           "keyword": "Inflation",
           "volume": 46,
-          "change": 31,
+          "change": 29,
           "category": "Sport",
           "history": [
             51,
-            42,
-            87,
-            45,
-            45,
-            63,
-            77
+            72,
+            53,
+            57,
+            54,
+            77,
+            72
           ]
         },
         {
           "keyword": "Grève",
           "volume": 39,
-          "change": 28,
+          "change": 48,
           "category": "Actualité",
           "history": [
-            60,
-            58,
-            44,
-            84,
-            74,
-            78,
-            79
+            43,
+            45,
+            85,
+            72,
+            62,
+            54,
+            68
           ]
         },
         {
           "keyword": "Macron",
           "volume": 32,
-          "change": 47,
+          "change": 4,
           "category": "Actualité",
           "history": [
-            66,
-            70,
-            42,
-            88,
-            59,
-            47,
-            48
+            49,
+            56,
+            49,
+            68,
+            87,
+            72,
+            63
           ]
         }
       ],
-      "updatedAt": "2026-12-02T00:31:15.793Z",
+      "updatedAt": "2026-12-03T05:42:09.035Z",
       "source": "fallback"
     },
     {
@@ -172,155 +172,155 @@
         {
           "keyword": "NBA",
           "volume": 95,
-          "change": 12,
+          "change": 7,
           "category": "Sport",
           "history": [
-            46,
+            71,
             89,
-            66,
-            48,
-            63,
-            83,
-            50
+            82,
+            47,
+            81,
+            87,
+            56
           ]
         },
         {
           "keyword": "GPT-5",
           "volume": 88,
-          "change": 10,
+          "change": 39,
           "category": "Actualité",
           "history": [
-            48,
+            46,
+            79,
+            59,
             53,
-            68,
-            52,
-            57,
-            51,
-            71
+            78,
+            44,
+            58
           ]
         },
         {
           "keyword": "Taylor Swift",
           "volume": 81,
-          "change": 38,
+          "change": 10,
           "category": "Actualité",
           "history": [
-            46,
-            49,
-            55,
-            45,
-            74,
-            80,
-            64
+            77,
+            62,
+            76,
+            59,
+            42,
+            87,
+            56
           ]
         },
         {
           "keyword": "Stock market",
           "volume": 74,
-          "change": 12,
+          "change": 43,
           "category": "Économie",
           "history": [
-            64,
-            71,
-            71,
-            65,
-            51,
-            51,
-            82
+            90,
+            69,
+            76,
+            43,
+            72,
+            41,
+            65
           ]
         },
         {
           "keyword": "Hurricane",
           "volume": 67,
-          "change": 44,
+          "change": 25,
           "category": "Actualité",
           "history": [
-            52,
-            63,
-            81,
             65,
-            56,
             88,
-            58
+            45,
+            89,
+            49,
+            71,
+            70
           ]
         },
         {
           "keyword": "Apple",
           "volume": 60,
-          "change": 13,
+          "change": 47,
           "category": "Tech",
           "history": [
-            45,
-            41,
-            75,
-            65,
+            73,
             60,
-            86,
-            40
+            78,
+            85,
+            43,
+            64,
+            43
           ]
         },
         {
           "keyword": "Immigration",
           "volume": 53,
-          "change": 44,
+          "change": 22,
           "category": "Actualité",
           "history": [
-            53,
-            52,
-            89,
-            83,
-            64,
-            72,
-            70
+            42,
+            82,
+            63,
+            56,
+            77,
+            77,
+            87
           ]
         },
         {
           "keyword": "Bitcoin",
           "volume": 46,
-          "change": 31,
+          "change": 36,
           "category": "Économie",
           "history": [
+            59,
+            72,
+            70,
+            83,
+            75,
             48,
-            88,
-            58,
-            85,
-            89,
-            51,
-            76
+            84
           ]
         },
         {
           "keyword": "Super Bowl",
           "volume": 39,
-          "change": 43,
+          "change": 35,
           "category": "Actualité",
           "history": [
-            82,
-            63,
-            56,
-            90,
-            50,
-            67,
-            61
+            70,
+            53,
+            57,
+            60,
+            46,
+            80,
+            70
           ]
         },
         {
           "keyword": "Netflix",
           "volume": 32,
-          "change": 45,
+          "change": 26,
           "category": "Divertissement",
           "history": [
-            59,
-            46,
-            65,
-            63,
-            75,
-            45,
-            63
+            82,
+            83,
+            78,
+            52,
+            85,
+            43,
+            46
           ]
         }
       ],
-      "updatedAt": "2026-12-02T00:31:17.386Z",
+      "updatedAt": "2026-12-03T05:42:10.623Z",
       "source": "fallback"
     },
     {
@@ -333,155 +333,155 @@
         {
           "keyword": "Premier League",
           "volume": 95,
-          "change": 17,
+          "change": 45,
           "category": "Sport",
           "history": [
-            50,
-            46,
+            75,
+            52,
+            54,
+            57,
+            65,
             89,
-            58,
-            81,
-            41,
-            88
+            42
           ]
         },
         {
           "keyword": "NHS",
           "volume": 88,
-          "change": 49,
+          "change": 8,
           "category": "Actualité",
           "history": [
-            58,
-            65,
-            74,
-            47,
-            86,
+            73,
+            48,
+            68,
+            46,
+            61,
             75,
-            64
+            41
           ]
         },
         {
           "keyword": "AI regulation",
           "volume": 81,
-          "change": 34,
+          "change": 32,
           "category": "Tech",
           "history": [
-            41,
-            87,
-            47,
-            83,
+            57,
+            69,
             55,
-            63,
-            41
+            88,
+            77,
+            79,
+            60
           ]
         },
         {
           "keyword": "Cost of living",
           "volume": 74,
-          "change": 25,
+          "change": 24,
           "category": "Actualité",
           "history": [
-            56,
-            81,
-            71,
-            68,
-            61,
+            67,
+            78,
+            55,
             51,
-            50
+            61,
+            56,
+            63
           ]
         },
         {
           "keyword": "Wimbledon",
           "volume": 67,
-          "change": 3,
+          "change": 15,
           "category": "Actualité",
           "history": [
-            48,
-            84,
-            46,
-            60,
-            76,
-            73,
-            89
+            88,
+            75,
+            50,
+            87,
+            50,
+            59,
+            86
           ]
         },
         {
           "keyword": "FTSE",
           "volume": 60,
-          "change": 37,
+          "change": 24,
           "category": "Actualité",
           "history": [
-            66,
-            59,
-            87,
-            56,
-            41,
-            77,
-            46
+            63,
+            71,
+            51,
+            65,
+            49,
+            47,
+            73
           ]
         },
         {
           "keyword": "Labour Party",
           "volume": 53,
-          "change": 8,
+          "change": 17,
           "category": "Actualité",
           "history": [
-            80,
-            81,
-            64,
-            85,
-            83,
-            59,
-            75
+            41,
+            86,
+            45,
+            53,
+            42,
+            41,
+            47
           ]
         },
         {
           "keyword": "BBC",
           "volume": 46,
-          "change": 35,
+          "change": 29,
           "category": "Actualité",
           "history": [
-            50,
-            84,
-            58,
-            46,
-            52,
-            84,
-            84
+            86,
+            75,
+            61,
+            68,
+            48,
+            61,
+            42
           ]
         },
         {
           "keyword": "King Charles",
           "volume": 39,
-          "change": 24,
+          "change": 22,
           "category": "Actualité",
           "history": [
-            60,
-            90,
-            53,
+            63,
             80,
-            83,
-            52,
-            73
+            57,
+            76,
+            76,
+            64,
+            74
           ]
         },
         {
           "keyword": "Brexit",
           "volume": 32,
-          "change": 4,
+          "change": 33,
           "category": "Actualité",
           "history": [
-            68,
-            75,
+            70,
+            52,
+            64,
             88,
-            82,
-            55,
-            49,
-            57
+            70,
+            89,
+            49
           ]
         }
       ],
-      "updatedAt": "2026-12-02T00:31:18.986Z",
+      "updatedAt": "2026-12-03T05:42:12.221Z",
       "source": "fallback"
     },
     {
@@ -494,155 +494,155 @@
         {
           "keyword": "Bundesliga",
           "volume": 95,
-          "change": 48,
+          "change": 39,
           "category": "Sport",
           "history": [
-            43,
-            64,
-            63,
-            69,
-            58,
-            56,
-            64
+            51,
+            42,
+            76,
+            57,
+            81,
+            87,
+            50
           ]
         },
         {
           "keyword": "KI",
           "volume": 88,
-          "change": 25,
+          "change": 17,
           "category": "Actualité",
           "history": [
-            85,
-            73,
-            82,
-            82,
-            49,
-            79,
-            56
+            46,
+            61,
+            78,
+            62,
+            58,
+            71,
+            87
           ]
         },
         {
           "keyword": "Energiekosten",
           "volume": 81,
-          "change": 6,
+          "change": 30,
           "category": "Actualité",
           "history": [
-            55,
-            71,
-            57,
-            87,
-            46,
-            64,
-            48
+            86,
+            52,
+            67,
+            62,
+            67,
+            72,
+            54
           ]
         },
         {
           "keyword": "Oktoberfest",
           "volume": 74,
-          "change": 10,
+          "change": 49,
           "category": "Actualité",
           "history": [
             63,
             77,
-            76,
-            86,
-            41,
-            43,
-            48
+            66,
+            70,
+            59,
+            46,
+            72
           ]
         },
         {
           "keyword": "Bundestag",
           "volume": 67,
-          "change": 32,
+          "change": 7,
           "category": "Actualité",
           "history": [
-            61,
+            90,
+            49,
+            50,
+            64,
+            48,
             69,
-            84,
-            82,
-            80,
-            59,
-            66
+            90
           ]
         },
         {
           "keyword": "Tesla",
           "volume": 60,
-          "change": 24,
+          "change": 51,
           "category": "Actualité",
           "history": [
+            80,
+            75,
+            69,
+            64,
             88,
-            68,
-            61,
-            76,
-            56,
-            72,
-            42
+            86,
+            72
           ]
         },
         {
           "keyword": "DAX",
           "volume": 53,
-          "change": 36,
+          "change": 23,
           "category": "Actualité",
           "history": [
-            60,
-            83,
-            57,
-            52,
-            66,
-            75,
-            42
+            55,
+            53,
+            78,
+            59,
+            85,
+            76,
+            54
           ]
         },
         {
           "keyword": "Champions League",
           "volume": 46,
-          "change": 51,
+          "change": 29,
           "category": "Sport",
           "history": [
-            70,
-            47,
+            89,
+            85,
+            85,
+            44,
             84,
-            65,
-            70,
-            55,
-            80
+            82,
+            47
           ]
         },
         {
           "keyword": "Wetter",
           "volume": 39,
-          "change": 30,
+          "change": 3,
           "category": "Actualité",
           "history": [
-            67,
-            74,
-            40,
-            89,
-            88,
-            87,
-            57
+            72,
+            57,
+            61,
+            64,
+            76,
+            84,
+            62
           ]
         },
         {
           "keyword": "Inflation",
           "volume": 32,
-          "change": 6,
+          "change": 31,
           "category": "Sport",
           "history": [
-            44,
-            60,
-            90,
-            45,
-            70,
-            82,
-            86
+            78,
+            80,
+            76,
+            50,
+            63,
+            52,
+            56
           ]
         }
       ],
-      "updatedAt": "2026-12-02T00:31:20.574Z",
+      "updatedAt": "2026-12-03T05:42:13.823Z",
       "source": "fallback"
     },
     {
@@ -655,155 +655,155 @@
         {
           "keyword": "アニメ",
           "volume": 95,
-          "change": 15,
+          "change": 20,
           "category": "Actualité",
           "history": [
-            57,
-            80,
-            67,
-            70,
-            79,
-            63,
-            62
+            56,
+            86,
+            61,
+            45,
+            83,
+            44,
+            67
           ]
         },
         {
           "keyword": "地震",
           "volume": 88,
-          "change": 34,
+          "change": 12,
           "category": "Actualité",
           "history": [
-            89,
-            53,
-            71,
-            59,
-            88,
-            51,
-            42
+            82,
+            87,
+            69,
+            50,
+            83,
+            82,
+            53
           ]
         },
         {
           "keyword": "Nvidia",
           "volume": 81,
-          "change": 41,
+          "change": 5,
           "category": "Actualité",
           "history": [
-            47,
-            84,
-            44,
-            77,
-            69,
-            45,
-            59
+            57,
+            51,
+            43,
+            54,
+            46,
+            81,
+            47
           ]
         },
         {
           "keyword": "野球",
           "volume": 74,
-          "change": 51,
+          "change": 5,
           "category": "Actualité",
           "history": [
-            76,
-            40,
-            44,
             73,
             41,
+            81,
+            89,
+            58,
             41,
-            54
+            53
           ]
         },
         {
           "keyword": "ChatGPT",
           "volume": 67,
-          "change": 21,
+          "change": 46,
           "category": "Tech",
           "history": [
-            82,
+            78,
+            78,
+            80,
+            51,
+            81,
             74,
-            42,
-            82,
-            68,
-            44,
-            64
+            65
           ]
         },
         {
           "keyword": "花粉症",
           "volume": 60,
-          "change": 17,
+          "change": 10,
           "category": "Actualité",
           "history": [
-            53,
-            55,
-            69,
-            42,
-            57,
-            88,
-            87
+            67,
+            56,
+            59,
+            47,
+            77,
+            71,
+            63
           ]
         },
         {
           "keyword": "円安",
           "volume": 53,
-          "change": 29,
+          "change": 33,
           "category": "Actualité",
           "history": [
-            75,
-            55,
-            63,
-            76,
+            74,
+            79,
+            80,
             44,
-            52,
-            62
+            43,
+            53,
+            51
           ]
         },
         {
           "keyword": "Netflix",
           "volume": 46,
-          "change": 12,
+          "change": 7,
           "category": "Divertissement",
           "history": [
-            66,
-            88,
-            69,
-            47,
-            46,
-            75,
-            63
+            56,
+            78,
+            52,
+            45,
+            54,
+            44,
+            45
           ]
         },
         {
           "keyword": "オリンピック",
           "volume": 39,
-          "change": 45,
+          "change": 24,
           "category": "Actualité",
           "history": [
-            86,
-            47,
-            43,
-            42,
+            51,
+            77,
+            64,
             46,
-            46,
-            82
+            89,
+            67,
+            41
           ]
         },
         {
           "keyword": "選挙",
           "volume": 32,
-          "change": 35,
+          "change": 29,
           "category": "Actualité",
           "history": [
-            62,
-            74,
-            64,
-            47,
-            62,
-            67,
-            50
+            70,
+            70,
+            76,
+            63,
+            52,
+            41,
+            64
           ]
         }
       ],
-      "updatedAt": "2026-12-02T00:31:22.167Z",
+      "updatedAt": "2026-12-03T05:42:15.411Z",
       "source": "fallback"
     },
     {
@@ -816,155 +816,155 @@
         {
           "keyword": "Futebol",
           "volume": 95,
-          "change": 41,
+          "change": 13,
           "category": "Actualité",
           "history": [
-            74,
-            65,
-            90,
-            40,
-            73,
+            82,
+            85,
             44,
-            52
+            62,
+            53,
+            77,
+            43
           ]
         },
         {
           "keyword": "Carnaval",
           "volume": 88,
-          "change": 15,
+          "change": 49,
           "category": "Actualité",
           "history": [
-            76,
-            85,
-            65,
+            61,
+            71,
             70,
-            45,
-            64,
-            74
+            67,
+            89,
+            62,
+            50
           ]
         },
         {
           "keyword": "IA",
           "volume": 81,
-          "change": 43,
+          "change": 23,
           "category": "Actualité",
           "history": [
-            45,
+            65,
+            86,
+            68,
+            70,
             51,
-            41,
-            88,
-            79,
             46,
-            48
+            63
           ]
         },
         {
           "keyword": "Lula",
           "volume": 74,
-          "change": 30,
+          "change": 45,
           "category": "Actualité",
           "history": [
-            76,
-            89,
-            63,
-            83,
-            45,
-            42,
-            85
+            68,
+            52,
+            71,
+            47,
+            85,
+            49,
+            49
           ]
         },
         {
           "keyword": "Dólar",
           "volume": 67,
-          "change": 42,
+          "change": 41,
           "category": "Actualité",
           "history": [
-            88,
-            44,
-            76,
+            66,
             49,
-            67,
-            51,
-            82
+            70,
+            54,
+            85,
+            61,
+            41
           ]
         },
         {
           "keyword": "Dengue",
           "volume": 60,
-          "change": 37,
+          "change": 35,
           "category": "Santé",
           "history": [
-            59,
-            53,
-            46,
-            51,
-            84,
-            54,
-            88
+            61,
+            85,
+            81,
+            81,
+            64,
+            44,
+            45
           ]
         },
         {
           "keyword": "Netflix",
           "volume": 53,
-          "change": 49,
+          "change": 6,
           "category": "Divertissement",
           "history": [
-            85,
-            41,
-            82,
-            47,
-            74,
-            47,
-            67
+            48,
+            80,
+            40,
+            42,
+            62,
+            59,
+            63
           ]
         },
         {
           "keyword": "Bitcoin",
           "volume": 46,
-          "change": 11,
+          "change": 12,
           "category": "Économie",
           "history": [
-            87,
-            69,
-            44,
-            84,
-            65,
-            42,
-            85
+            48,
+            66,
+            59,
+            56,
+            45,
+            81,
+            61
           ]
         },
         {
           "keyword": "Neymar",
           "volume": 39,
-          "change": 30,
+          "change": 17,
           "category": "Actualité",
           "history": [
-            81,
-            55,
-            50,
-            51,
-            85,
-            55,
-            48
+            47,
+            79,
+            83,
+            46,
+            66,
+            46,
+            62
           ]
         },
         {
           "keyword": "ChatGPT",
           "volume": 32,
-          "change": 31,
+          "change": 18,
           "category": "Tech",
           "history": [
-            74,
-            46,
-            43,
-            46,
-            55,
-            85,
-            60
+            79,
+            61,
+            89,
+            84,
+            66,
+            65,
+            64
           ]
         }
       ],
-      "updatedAt": "2026-12-02T00:31:23.764Z",
+      "updatedAt": "2026-12-03T05:42:16.997Z",
       "source": "fallback"
     },
     {
@@ -977,155 +977,155 @@
         {
           "keyword": "Cricket IPL",
           "volume": 95,
-          "change": 29,
+          "change": 45,
           "category": "Sport",
           "history": [
-            51,
-            70,
-            76,
+            85,
+            64,
             81,
-            76,
-            50,
-            45
+            75,
+            75,
+            47,
+            75
           ]
         },
         {
           "keyword": "AI Jobs",
           "volume": 88,
-          "change": 38,
+          "change": 44,
           "category": "Tech",
           "history": [
-            42,
-            45,
-            63,
-            86,
+            66,
+            76,
+            78,
             77,
-            90,
-            40
+            86,
+            73,
+            70
           ]
         },
         {
           "keyword": "Monsoon",
           "volume": 81,
-          "change": 36,
+          "change": 5,
           "category": "Actualité",
           "history": [
-            60,
-            41,
-            68,
+            47,
+            43,
             71,
-            49,
-            72,
-            62
+            62,
+            88,
+            66,
+            48
           ]
         },
         {
           "keyword": "Modi",
           "volume": 74,
-          "change": 31,
+          "change": 38,
           "category": "Actualité",
           "history": [
-            82,
-            72,
-            89,
-            66,
-            72,
-            57,
-            68
+            76,
+            64,
+            70,
+            41,
+            68,
+            63,
+            80
           ]
         },
         {
           "keyword": "Bollywood",
           "volume": 67,
-          "change": 4,
+          "change": 20,
           "category": "Actualité",
           "history": [
-            71,
-            80,
-            71,
-            83,
-            80,
-            49,
-            52
+            41,
+            55,
+            47,
+            60,
+            56,
+            51,
+            80
           ]
         },
         {
           "keyword": "Sensex",
           "volume": 60,
-          "change": 21,
+          "change": 13,
           "category": "Actualité",
           "history": [
-            70,
-            89,
-            79,
-            67,
-            70,
-            44,
-            62
+            53,
+            55,
+            64,
+            49,
+            51,
+            77,
+            83
           ]
         },
         {
           "keyword": "ChatGPT",
           "volume": 53,
-          "change": 31,
+          "change": 38,
           "category": "Tech",
           "history": [
-            76,
-            77,
-            79,
-            45,
-            69,
             51,
-            49
+            55,
+            89,
+            85,
+            74,
+            65,
+            58
           ]
         },
         {
           "keyword": "Dengue",
           "volume": 46,
-          "change": 29,
+          "change": 48,
           "category": "Santé",
           "history": [
+            87,
+            54,
             70,
-            88,
-            86,
-            70,
-            45,
+            79,
             57,
-            82
+            48,
+            69
           ]
         },
         {
           "keyword": "Rupee",
           "volume": 39,
-          "change": 41,
+          "change": 12,
           "category": "Économie",
           "history": [
-            73,
-            85,
-            89,
-            65,
-            71,
-            52,
-            42
+            51,
+            55,
+            48,
+            72,
+            77,
+            74,
+            46
           ]
         },
         {
           "keyword": "Yoga",
           "volume": 32,
-          "change": 41,
+          "change": 52,
           "category": "Actualité",
           "history": [
-            69,
-            84,
-            49,
-            49,
-            59,
+            81,
             61,
-            49
+            66,
+            80,
+            89,
+            47,
+            62
           ]
         }
       ],
-      "updatedAt": "2026-12-02T00:31:25.365Z",
+      "updatedAt": "2026-12-03T05:42:18.585Z",
       "source": "fallback"
     },
     {
@@ -1138,155 +1138,155 @@
         {
           "keyword": "K-드라마",
           "volume": 95,
-          "change": 24,
+          "change": 33,
           "category": "Actualité",
           "history": [
-            74,
-            72,
-            49,
-            82,
-            85,
-            46,
-            81
+            62,
+            70,
+            58,
+            58,
+            69,
+            58,
+            55
           ]
         },
         {
           "keyword": "삼성",
           "volume": 88,
-          "change": 43,
+          "change": 16,
           "category": "Actualité",
           "history": [
-            73,
+            49,
+            76,
+            83,
+            53,
             65,
-            66,
-            84,
-            74,
-            79,
-            68
+            62,
+            48
           ]
         },
         {
           "keyword": "BTS",
           "volume": 81,
-          "change": 39,
+          "change": 36,
           "category": "Divertissement",
           "history": [
+            52,
+            80,
+            41,
+            73,
+            61,
             47,
-            51,
-            87,
-            70,
-            69,
-            74,
-            65
+            62
           ]
         },
         {
           "keyword": "코스피",
           "volume": 74,
-          "change": 48,
+          "change": 27,
           "category": "Actualité",
           "history": [
-            60,
-            61,
-            40,
-            51,
-            57,
-            66,
-            87
+            45,
+            41,
+            69,
+            78,
+            50,
+            41,
+            45
           ]
         },
         {
           "keyword": "손흥민",
           "volume": 67,
-          "change": 37,
+          "change": 22,
           "category": "Actualité",
           "history": [
-            41,
-            77,
-            64,
-            89,
-            65,
-            62,
-            46
+            85,
+            52,
+            46,
+            52,
+            46,
+            45,
+            59
           ]
         },
         {
           "keyword": "ChatGPT",
           "volume": 60,
-          "change": 43,
+          "change": 15,
           "category": "Tech",
           "history": [
-            83,
-            67,
-            59,
-            83,
-            84,
-            87,
-            70
+            76,
+            68,
+            56,
+            85,
+            47,
+            44,
+            73
           ]
         },
         {
           "keyword": "부동산",
           "volume": 53,
-          "change": 2,
+          "change": 32,
           "category": "Actualité",
           "history": [
-            63,
-            63,
+            45,
+            53,
+            68,
+            70,
             89,
-            57,
-            65,
-            71,
-            46
+            54,
+            87
           ]
         },
         {
           "keyword": "건강",
           "volume": 46,
-          "change": 29,
+          "change": 35,
           "category": "Actualité",
           "history": [
-            55,
-            78,
-            62,
-            64,
-            63,
+            50,
+            41,
+            77,
+            48,
+            77,
             89,
-            84
+            72
           ]
         },
         {
           "keyword": "선거",
           "volume": 39,
-          "change": 46,
+          "change": 29,
           "category": "Actualité",
           "history": [
-            46,
-            41,
+            58,
+            68,
+            70,
+            65,
+            62,
             75,
-            64,
-            44,
-            67,
-            87
+            74
           ]
         },
         {
           "keyword": "넷플릭스",
           "volume": 32,
-          "change": 23,
+          "change": 42,
           "category": "Actualité",
           "history": [
-            86,
-            53,
-            86,
-            41,
-            51,
-            72,
-            89
+            76,
+            84,
+            45,
+            76,
+            66,
+            42,
+            67
           ]
         }
       ],
-      "updatedAt": "2026-12-02T00:31:26.962Z",
+      "updatedAt": "2026-12-03T05:42:20.178Z",
       "source": "fallback"
     },
     {
@@ -1299,155 +1299,155 @@
         {
           "keyword": "Liga MX",
           "volume": 95,
-          "change": 7,
+          "change": 39,
           "category": "Sport",
           "history": [
-            69,
-            65,
-            56,
-            78,
-            46,
-            43,
-            73
+            53,
+            74,
+            48,
+            67,
+            41,
+            89,
+            69
           ]
         },
         {
           "keyword": "Sheinbaum",
           "volume": 88,
-          "change": 34,
+          "change": 4,
           "category": "Sport",
           "history": [
-            50,
-            51,
-            50,
-            80,
+            79,
+            45,
+            65,
+            53,
+            86,
             83,
-            90,
-            54
+            83
           ]
         },
         {
           "keyword": "Peso",
           "volume": 81,
-          "change": 20,
+          "change": 18,
           "category": "Économie",
           "history": [
-            47,
-            45,
-            42,
-            53,
-            73,
-            41,
-            57
+            71,
+            60,
+            83,
+            64,
+            69,
+            52,
+            55
           ]
         },
         {
           "keyword": "Narcos",
           "volume": 74,
-          "change": 43,
+          "change": 45,
           "category": "Actualité",
           "history": [
-            89,
-            54,
-            56,
+            64,
             61,
-            65,
-            45,
-            65
+            57,
+            58,
+            83,
+            52,
+            85
           ]
         },
         {
           "keyword": "IA",
           "volume": 67,
-          "change": 42,
+          "change": 43,
           "category": "Actualité",
           "history": [
-            85,
-            81,
-            67,
-            68,
-            81,
+            45,
+            42,
+            62,
             70,
-            87
+            50,
+            60,
+            80
           ]
         },
         {
           "keyword": "Telenovela",
           "volume": 60,
-          "change": 48,
+          "change": 43,
           "category": "Actualité",
           "history": [
-            58,
+            77,
+            88,
+            76,
+            49,
             46,
-            50,
-            87,
-            85,
-            55,
-            52
+            74,
+            48
           ]
         },
         {
           "keyword": "Diabetes",
           "volume": 53,
-          "change": 38,
+          "change": 22,
           "category": "Actualité",
           "history": [
-            48,
-            80,
-            60,
-            40,
-            51,
-            62,
-            60
+            50,
+            85,
+            54,
+            87,
+            65,
+            59,
+            44
           ]
         },
         {
           "keyword": "Bitcoin",
           "volume": 46,
-          "change": 36,
+          "change": 30,
           "category": "Économie",
           "history": [
-            44,
-            72,
-            77,
+            89,
+            75,
+            78,
+            69,
             59,
-            88,
-            40,
-            41
+            56,
+            57
           ]
         },
         {
           "keyword": "Copa",
           "volume": 39,
-          "change": 29,
+          "change": 26,
           "category": "Actualité",
           "history": [
-            58,
-            41,
-            41,
-            49,
-            42,
-            87,
-            87
+            81,
+            52,
+            53,
+            67,
+            52,
+            63,
+            60
           ]
         },
         {
           "keyword": "ChatGPT",
           "volume": 32,
-          "change": 12,
+          "change": 3,
           "category": "Tech",
           "history": [
-            57,
+            67,
             68,
-            56,
-            60,
-            44,
-            71,
-            80
+            69,
+            41,
+            83,
+            68,
+            82
           ]
         }
       ],
-      "updatedAt": "2026-12-02T00:31:28.610Z",
+      "updatedAt": "2026-12-03T05:42:21.768Z",
       "source": "fallback"
     },
     {
@@ -1460,155 +1460,155 @@
         {
           "keyword": "AFCON",
           "volume": 95,
-          "change": 5,
+          "change": 15,
           "category": "Actualité",
           "history": [
+            74,
+            88,
+            50,
+            63,
             51,
-            58,
-            68,
-            60,
-            89,
-            67,
-            74
+            65,
+            77
           ]
         },
         {
           "keyword": "Naira",
           "volume": 88,
-          "change": 48,
+          "change": 8,
           "category": "Tech",
           "history": [
-            77,
-            88,
-            76,
-            49,
-            47,
-            43,
-            42
+            71,
+            48,
+            69,
+            69,
+            85,
+            80,
+            87
           ]
         },
         {
           "keyword": "Afrobeats",
           "volume": 81,
-          "change": 33,
+          "change": 44,
           "category": "Actualité",
           "history": [
-            90,
-            46,
-            68,
-            55,
-            74,
-            84,
-            46
+            82,
+            47,
+            85,
+            82,
+            65,
+            50,
+            85
           ]
         },
         {
           "keyword": "Fintech",
           "volume": 74,
-          "change": 31,
+          "change": 19,
           "category": "Tech",
           "history": [
-            83,
-            71,
-            46,
-            78,
-            63,
-            69,
-            80
+            60,
+            65,
+            76,
+            41,
+            82,
+            60,
+            90
           ]
         },
         {
           "keyword": "Tinubu",
           "volume": 67,
-          "change": 38,
+          "change": 41,
           "category": "Actualité",
           "history": [
-            51,
+            78,
+            46,
+            79,
+            70,
             72,
-            66,
-            44,
-            64,
-            63,
-            49
+            58,
+            42
           ]
         },
         {
           "keyword": "Nollywood",
           "volume": 60,
-          "change": 26,
+          "change": 29,
           "category": "Actualité",
           "history": [
-            64,
-            52,
-            47,
-            70,
-            40,
             46,
-            43
+            43,
+            41,
+            50,
+            88,
+            42,
+            63
           ]
         },
         {
           "keyword": "Malaria",
           "volume": 53,
-          "change": 26,
+          "change": 46,
           "category": "Actualité",
           "history": [
-            52,
-            60,
-            47,
+            64,
             79,
-            55,
-            60,
-            43
+            76,
+            63,
+            43,
+            87,
+            83
           ]
         },
         {
           "keyword": "Bitcoin",
           "volume": 46,
-          "change": 49,
+          "change": 46,
           "category": "Économie",
           "history": [
-            78,
+            81,
+            75,
+            57,
+            80,
+            61,
             51,
-            44,
-            44,
-            54,
-            56,
-            65
+            61
           ]
         },
         {
           "keyword": "AI Africa",
           "volume": 39,
-          "change": 23,
+          "change": 39,
           "category": "Tech",
           "history": [
-            61,
-            73,
-            40,
-            73,
-            56,
-            50,
-            51
+            45,
+            89,
+            72,
+            54,
+            66,
+            44,
+            57
           ]
         },
         {
           "keyword": "Lagos",
           "volume": 32,
-          "change": 19,
+          "change": 44,
           "category": "Actualité",
           "history": [
-            50,
-            73,
-            90,
-            67,
-            86,
-            40,
-            43
+            46,
+            42,
+            61,
+            42,
+            44,
+            55,
+            41
           ]
         }
       ],
-      "updatedAt": "2026-12-02T00:31:30.209Z",
+      "updatedAt": "2026-12-03T05:42:23.349Z",
       "source": "fallback"
     }
   ]
